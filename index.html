@@ -31,11 +31,20 @@
       font-size: clamp(1rem, 3vw, 1.25rem);
       color: #6b6b6b;
     }
+    a.link {
+      font-size: 1rem;
+      color: #1f1f1f;
+      text-decoration: none;
+      border-bottom: 1px solid #c9c9c9;
+      padding-bottom: 2px;
+    }
+    a.link:hover { border-bottom-color: #1f1f1f; }
   </style>
 </head>
 <body>
   <h1>안녕하세요, 박윤정입니다</h1>
   <p id="today"></p>
+  <a class="link" href="product-sm-m250.html">제품상세 - SM-M250</a>
   <script>
     document.getElementById("today").textContent =
       new Date().toLocaleDateString("ko-KR", {
